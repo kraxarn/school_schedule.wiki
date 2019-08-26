@@ -1,4 +1,6 @@
 Thank you for wanting to help out!
+
+This page will describe how you can help out with adding support for resource booking for your school.
 You can find an English guide here on top and a Swedish one further down.
 
 ## English
