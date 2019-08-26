@@ -4,7 +4,7 @@ This page will describe how you can help out with adding support for resource bo
 You can find an English guide here on top and a Swedish one further down.
 
 ## English
-Go to the website for booking resources. This usually the normal school website prefixed with "kronox.", for example "mdh.se" would be "kronox.mdh.se". Then, login and go to the "resource booking" tab. You should see the available resources to book as tabs near the top. Next, right click and select to view the "page source". You want to look for a section that looks like this:
+Go to the website for booking resources. This is usually the normal school website prefixed with "kronox.", for example "mdh.se" would be "kronox.mdh.se". Then, login and go to the "resource booking" tab. You should see the available resources to book as tabs near the top. Next, right click and select to view the "page source". You want to look for a section that looks like this:
 ```html
 <div class="nav">
   <ul class="menu">
